@@ -1,0 +1,18 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+
+# Browser Profiles and Cookies
+ig_profile/
+bot_profiles/
+scratch/
+
+# Sensitive Configuration Files
+accounts.csv
+
+# IDEs and System
+.vscode/
+.idea/
+.DS_Store
